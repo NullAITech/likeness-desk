@@ -32,7 +32,7 @@ Voice cloning and Wav2Lip rendering run locally. Optional conversational replies
 ## 30-Second Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/likeness-desk.git
+git clone https://github.com/NullAITech/likeness-desk.git
 cd likeness-desk
 LIKENESS_LAZY_GPU=1 node server.js   # preview mode, no CUDA warm-up
 # open http://127.0.0.1:9395
@@ -146,4 +146,4 @@ Optional voluntary support:
 - **Stripe**: [Buy Us a Coffee](https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X)
 - **Solana**: `GG2eQbVh8ut1BK6j1A2tz7pSySdLpD38BgyEhGcxdXoK`
 
-Engineered by **Neal Frazier Tech** ([@1nc0gn30](https://github.com/1nc0gn30)) • **NullAI Platform** ([https://nullai.tech](https://nullai.tech)) • Repo: [1nc0gn30/likeness-desk](https://github.com/1nc0gn30/likeness-desk) • Studio: [zoth.nullai.tech/tools/likeness-desk](https://zoth.nullai.tech/tools/likeness-desk)
+Engineered by **Neal Frazier Tech** ([@1nc0gn30](https://github.com/1nc0gn30)) • **NullAI Platform** ([https://nullai.tech](https://nullai.tech)) • Repo: [1nc0gn30/likeness-desk](https://github.com/NullAITech/likeness-desk) • Studio: [zoth.tech/tools/likeness-desk](https://zoth.tech/tools/likeness-desk)
